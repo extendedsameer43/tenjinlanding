@@ -67,7 +67,7 @@ export function HeroSection() {
       {/* Background Pattern */}
       <div className="absolute inset-0">
         {/* Dot pattern overlay using reusable component */}
-        <DotPattern className="opacity-100" size="md" fadeStyle="ellipse" />
+        <DotPattern className="opacity-20" size="md" fadeStyle="ellipse" />
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
